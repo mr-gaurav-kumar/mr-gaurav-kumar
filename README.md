@@ -1,216 +1,119 @@
-# 👋 Hi, I'm Gaurav Kumar
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=transparent&height=150&text=Gaurav%20Kumar&fontSize=64&fontColor=C9A96E&fontAlignY=45&desc=AI%20%26%20ML%20Engineer%20%C2%B7%20Backend%20Developer%20%C2%B7%20IIT%20Madras&descSize=16&descAlignY=78&descColor=8B949E&animation=fadeIn" alt="Gaurav Kumar"/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Cormorant+Garamond&weight=500&size=24&duration=3500&pause=1200&color=C9A96E&center=true&vCenter=true&width=620&lines=Crafting+intelligent+systems%2C+end+to+end.;Retrieval%2C+reasoning%2C+and+the+infrastructure+beneath.;Where+data+becomes+decisions." alt="tagline"/>
+
+<br/>
+
+<a href="https://linkedin.com/in/gaurav-k-sinha"><img src="https://img.shields.io/badge/LinkedIn-0D1117?style=flat-square&logo=linkedin&logoColor=C9A96E&labelColor=0D1117" alt="LinkedIn"/></a>&nbsp;
+<a href="https://kaggle.com/gauravkrsinha"><img src="https://img.shields.io/badge/Kaggle-0D1117?style=flat-square&logo=kaggle&logoColor=C9A96E&labelColor=0D1117" alt="Kaggle"/></a>&nbsp;
+<a href="mailto:gauravkr.pro@gmail.com"><img src="https://img.shields.io/badge/Email-0D1117?style=flat-square&logo=gmail&logoColor=C9A96E&labelColor=0D1117" alt="Email"/></a>&nbsp;
+<a href="https://github.com/Mr-GauravKumar"><img src="https://img.shields.io/badge/Primary%20GitHub-0D1117?style=flat-square&logo=github&logoColor=C9A96E&labelColor=0D1117" alt="GitHub"/></a>
+
+</div>
+
+<br/>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=280&color=gradient&text=GAURAV%20KUMAR&fontSize=65&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=AI%20Engineer%20|%20ML%20Engineer%20|%20Backend%20Developer&descAlignY=60"/>
+  <i>I design and ship AI systems that hold up in production: retrieval-augmented assistants,<br/>
+  recommendation engines, and the backends and pipelines that keep them reliable.</i>
 </p>
+
+<br/>
+
+<div align="center">
+
+<table>
+  <tr>
+    <td align="center" width="25%"><sub><b>FOCUS</b></sub><br/>RAG · LLMs · MLOps</td>
+    <td align="center" width="25%"><sub><b>EDUCATION</b></sub><br/>B.S. Data Science · IIT Madras</td>
+    <td align="center" width="25%"><sub><b>COMPETING</b></sub><br/>Kaggle · DSA (Striver A–Z)</td>
+    <td align="center" width="25%"><sub><b>BASED IN</b></sub><br/>Ghaziabad, India</td>
+  </tr>
+</table>
+
+</div>
+
+<br/>
+
+<h3 align="center">Toolkit</h3>
 
 <p align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=25&duration=3000&pause=1000&center=true&vCenter=true&width=900&lines=AI+Engineer;Machine+Learning+Enthusiast;Backend+Developer;FastAPI+%26+Flask+Developer;Kaggle+Competitor;Building+Production+Ready+AI+Systems"/>
+  <img src="https://skillicons.dev/icons?i=python,pytorch,sklearn,fastapi,flask,js,vue&theme=dark" alt="core"/>
+  <br/><br/>
+  <img src="https://skillicons.dev/icons?i=docker,gcp,linux,redis,mysql,sqlite,git,githubactions&theme=dark" alt="infra"/>
 </p>
+
+<p align="center"><sub>also · Pandas · NumPy · XGBoost · Hugging Face · Celery · llama.cpp</sub></p>
+
+<br/>
+
+<h3 align="center">Selected Work</h3>
+
+<div align="center">
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/mr-gaurav-kumar/EchoTune-Music-Recommender"><b>EchoTune ↗</b></a><br/>
+      <sub>Music recommendation engine that learns from listening behaviour and user preferences.</sub><br/><br/>
+      <code>Python</code> <code>ML</code> <code>Pandas</code>
+    </td>
+    <td width="50%" valign="top">
+      <b>Dev-RAG</b><br/>
+      <sub>Retrieval-augmented assistant for developers using embeddings and semantic search.</sub><br/><br/>
+      <code>LLM</code> <code>RAG</code> <code>FastAPI</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <b>Quiz Master V2</b><br/>
+      <sub>Full-stack quiz and exam platform with background jobs and caching.</sub><br/><br/>
+      <code>Flask</code> <code>Vue.js</code> <code>Redis</code> <code>Celery</code>
+    </td>
+    <td width="50%" valign="top">
+      <b>Applied ML</b><br/>
+      <sub>Regression, classification, feature engineering and tuned gradient-boosting models.</sub><br/><br/>
+      <code>XGBoost</code> <code>scikit-learn</code>
+    </td>
+  </tr>
+</table>
+
+</div>
+
+<br/>
+
+<h3 align="center">Activity</h3>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=mr-gaurav-kumar&label=Profile%20Views&color=blueviolet&style=for-the-badge"/>
-</p>
-
----
-
-# 🚀 Building Production-Ready AI Systems
-
-> AI-powered applications • Backend APIs • Machine Learning • Recommendation Systems • Intelligent Automation
-
----
-
-## 👨‍💻 About Me
-
-* 🎓 BS Degree in Data Science & Applications – IIT Madras
-* 🏆 Active Kaggle Competitor
-* 🧠 Passionate about Artificial Intelligence & Machine Learning
-* 💻 Backend Developer using Flask & FastAPI
-* 📚 Solving DSA (Striver A-Z Sheet)
-* ☁️ Exploring MLOps & Cloud Technologies
-* 🚀 Building Real-World AI Applications
-* 🎯 Goal: Become a World-Class AI Engineer
-
----
-
-## 🎯 Current Focus
-
-* Machine Learning
-* Deep Learning
-* RAG Applications
-* AI Assistants
-* FastAPI Backend Development
-* System Design
-* MLOps & Deployment
-
----
-
-## ⚒️ Tech Stack
-
-### Languages
-
-<p>
-<img src="https://skillicons.dev/icons?i=python,javascript,mysql,sqlite"/>
-</p>
-
-### Backend Development
-
-<p>
-<img src="https://skillicons.dev/icons?i=flask,fastapi"/>
-</p>
-
-### Tools & Platforms
-
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,docker"/>
-</p>
-
-### Machine Learning
-
-<p>
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas"/>
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy"/>
-<img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn"/>
-<img src="https://img.shields.io/badge/XGBoost-FF6600?style=for-the-badge"/>
-</p>
-
----
-
-## 🚀 Featured Projects
-
-### 🎵 EchoTune Music Recommender
-
-AI-powered recommendation system that suggests songs based on listening behavior and user preferences.
-
-🔗 https://github.com/mr-gaurav-kumar/EchoTune-Music-Recommender
-
----
-
-### 🤖 Retrieval Augmented Generation (RAG)
-
-Developer-focused RAG system using embeddings and semantic search for intelligent retrieval.
-
----
-
-### 📝 Quiz Master V2
-
-Full-stack quiz platform built with Flask, Vue.js, Redis, Celery, and SQLite.
-
----
-
-### 📊 Machine Learning Projects
-
-Projects covering:
-
-* Regression
-* Classification
-* Feature Engineering
-* Hyperparameter Tuning
-* Model Optimization
-
----
-
-## 📊 GitHub Statistics
-
-<p align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=mr-gaurav-kumar&show_icons=true&theme=tokyonight&hide_border=true"/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mr-gaurav-kumar&layout=compact&theme=tokyonight&hide_border=true"/>
-
-</p>
-
----
-
-## 📈 Contribution Graph
-
-<p align="center">
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=mr-gaurav-kumar&theme=react-dark&hide_border=true&area=true"/>
-</p>
-
----
-
-## 🔥 GitHub Streak
-
-<p align="center">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=mr-gaurav-kumar&theme=tokyonight&hide_border=true"/>
-</p>
-
----
-
-## 🏆 GitHub Trophies
-
-<p align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=mr-gaurav-kumar&theme=tokyonight&row=1&column=7&no-frame=true"/>
-</p>
-
----
-
-## 📚 Currently Learning
-
-```text
-Machine Learning      ████████████████░ 90%
-Deep Learning         ████████████░░░░ 75%
-FastAPI               ███████████████░ 85%
-System Design         ████████░░░░░░░░ 50%
-MLOps                 ██████░░░░░░░░░░ 40%
-```
-
----
-
-## 🐍 Snake Contribution Animation
-
-```md
-![Snake animation](https://github.com/mr-gaurav-kumar/mr-gaurav-kumar/blob/output/github-contribution-grid-snake-dark.svg)
-```
-
-> Requires GitHub Actions setup.
-
----
-
-## 📈 Activity Metrics
-
-<p align="center">
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=mr-gaurav-kumar&theme=tokyonight"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=mr-gaurav-kumar&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&hide_title=true&bg_color=00000000&icon_color=C9A96E&text_color=8B949E&title_color=C9A96E" alt="stats"/>
+  &nbsp;
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mr-gaurav-kumar&layout=compact&langs_count=6&hide_border=true&hide_title=true&bg_color=00000000&text_color=8B949E" alt="languages"/>
 </p>
 
 <p align="center">
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=mr-gaurav-kumar&theme=tokyonight"/>
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=mr-gaurav-kumar&theme=tokyonight"/>
-</p>
-
----
-
-## 🌐 Connect With Me
-
-<p align="center">
-
-<a href="https://github.com/mr-gaurav-kumar">
-<img src="https://skillicons.dev/icons?i=github"/>
-</a>
-
-<a href="#">
-<img src="https://skillicons.dev/icons?i=linkedin"/>
-</a>
-
-<a href="#">
-<img src="https://skillicons.dev/icons?i=gmail"/>
-</a>
-
-</p>
-
----
-
-## 💡 Quote
-
-> Consistency beats intensity. Small improvements every day compound into extraordinary results.
-
----
-
-<p align="center">
-⭐ Thanks for visiting my profile! ⭐
+  <img src="https://streak-stats.demolab.com?user=mr-gaurav-kumar&hide_border=true&background=00000000&stroke=30363D&ring=C9A96E&fire=C9A96E&currStreakNum=C9A96E&sideNums=8B949E&currStreakLabel=C9A96E&sideLabels=8B949E&dates=6E7681" alt="streak"/>
 </p>
 
 <p align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=gradient"/>
+  <img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=mr-gaurav-kumar&hide_border=true&hide_title=true&bg_color=0D1117&color=8B949E&line=C9A96E&point=E6EDF3&area=true&area_color=C9A96E" alt="activity graph"/>
+</p>
+
+<br/>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mr-gaurav-kumar/mr-gaurav-kumar/output/snake-dark.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mr-gaurav-kumar/mr-gaurav-kumar/output/snake-light.svg"/>
+    <img alt="contribution snake" src="https://raw.githubusercontent.com/mr-gaurav-kumar/mr-gaurav-kumar/output/snake-dark.svg"/>
+  </picture>
+</p>
+
+<br/>
+
+<p align="center">
+  <sub><i>Consistency compounds. Open to AI Engineer roles and collaborations — <a href="mailto:gauravkr.pro@gmail.com">let's talk</a>.</i></sub>
+  <br/><br/>
+  <img src="https://komarev.com/ghpvc/?username=mr-gaurav-kumar&style=flat-square&color=0D1117&label=visitors&labelColor=0D1117" alt="visitors"/>
 </p>
