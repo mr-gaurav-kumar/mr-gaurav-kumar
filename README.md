@@ -359,17 +359,7 @@ Worked on fraud-risk monitoring and device intelligence systems.
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=mr-gaurav-kumar&bg_color=0D1117&color=8B949E&line=C9A96E&point=E6EDF3&area=true&area_color=C9A96E&hide_border=true" alt="Contribution graph"/>
-
-</div>
-
----
-
-## 🏆 GitHub Achievements
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=mr-gaurav-kumar&theme=tokyonight&row=1&column=7&no-frame=true" width="100%" alt="GitHub trophies"/>
+<img width="100%" src="https://ghchart.rshah.org/C9A96E/mr-gaurav-kumar" alt="Contribution calendar"/>
 
 </div>
 
