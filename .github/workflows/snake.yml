@@ -1,0 +1,46 @@
+
+name: ✨ Generate Contribution Snake
+
+on:
+  schedule:
+    # Automatically regenerate every 12 hours
+    - cron: "0 */12 * * *"
+
+  workflow_dispatch:
+
+  push:
+    branches:
+      - main
+    paths:
+      - ".github/workflows/snake.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: generate-snake
+  cancel-in-progress: true
+
+jobs:
+  generate:
+    name: 🐍 Build Contribution Snake
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: 🎨 Generate Premium Snake Animations
+        uses: Platane/snk@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/snake-dark.svg?palette=github-dark&color_snake=%23C9A96E&color_dots=%23161B22,%232E2A22,%235C4D35,%238F7650,%23C9A96E
+            dist/snake-light.svg?palette=github-light&color_snake=%238F7650&color_dots=%23EBEDF0,%23EFE4CF,%23DCC69C,%23C9A96E,%238F7650
+
+      - name: 🚀 Publish Snake Animations
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+          keep_history: false
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
